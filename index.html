@@ -39,9 +39,9 @@
 <div class="page">
   <header class="hero" id="privacy">
     <h1>《魔物娘转运军》隐私政策</h1>
-    <p>生效日期：2026年12月17日 · 最后更新：2026年12月17日</p>
+    <p>生效日期：2026年12月17日 · 最后更新：2026年12月17日（第 2 版，补充设备标识与 SDK 初始化说明）</p>
     <p>开发者：EXPLODINGTNT（TapTap 开发者账号）</p>
-    <p>适用游戏：《魔物娘转运军》Android 测试版，包名 <code>com.tnt.monstergirlslot</code></p>
+    <p>适用游戏：《魔物娘转运军》Android 测试版，包名 <code>game.taptap.tnt.monstergirlslot</code></p>
     <p><span class="pill">免费测试</span><span class="pill">无内购</span><span class="pill">无广告</span></p>
   </header>
 
@@ -61,6 +61,7 @@
       <p class="lead">欢迎使用《魔物娘转运军》。本游戏是一款免费的 Android 测试游戏，由个人开发者 EXPLODINGTNT 提供。</p>
       <p>为了满足 TapTap 登录、实名认证和未成年人防沉迷的要求，本游戏接入了 TapSDK。我们非常重视你的个人信息和隐私。本政策说明本游戏会处理哪些信息、为什么处理，以及你可以如何管理这些信息。</p>
       <p>本政策适用于本游戏 Android 测试版，不适用于 TapTap 客户端或其他第三方产品。使用 TapTap 客户端时，请同时阅读 TapTap 自身的隐私政策。</p>
+      <div class="note"><strong>同意前不初始化 SDK：</strong>本游戏只有在您点击“同意并继续”后才会初始化 TapSDK，并开始处理本政策所述信息；在您同意前，不会读取 OAID、Android ID 等设备标识。若您点击“不同意并退出”，游戏会退出，不会初始化 SDK。</div>
     </section>
 
     <section id="about">
@@ -79,7 +80,7 @@
       <p>当你使用 TapTap 快速实名认证或手动实名认证时，TapSDK 或其服务商/TapTap 会处理你的<strong>姓名、身份证件号码、出生日期/年龄段和认证结果</strong>，用于核验真实身份、判断是否未成年以及执行防沉迷时段和时长限制。相关实名信息由 TapSDK/TapTap 及其对接的实名认证服务处理；本游戏客户端不会把身份证件号码保存在本地存档中，我们也不会另外将实名信息用于广告或营销。</p>
 
       <h3>2. 设备、网络和运行信息</h3>
-      <p>为了实现登录、实名认证和防沉迷，并保障服务稳定与安全，TapSDK 会处理以下信息：设备型号、系统版本、设备 CPU 信息、设备内存信息、Android ID、网络类型与网络状态、IP 地址，以及必要的访问日志和错误日志。我们使用这些信息用于网络连接、故障排查和信息安全。</p>
+      <p>为了实现登录、实名认证、防沉迷和安全风控，并保障服务稳定，TapSDK 会处理以下设备与网络信息：设备型号、系统版本、设备 CPU 信息、设备内存信息、Android ID、OAID（匿名设备标识符）、网络类型与网络状态、IP 地址，以及必要的访问日志和错误日志。OAID 由设备厂商或移动安全联盟（MSA）提供的系统接口返回，设备不支持时可能无法获取。我们和 TapSDK 仅将 OAID 用于设备识别、TapTap 登录/实名/防沉迷合规风控、安全校验与故障排查，不将其用于广告推送或跨应用追踪。</p>
 
       <h3>3. 本地游戏数据</h3>
       <p>游戏进度、角色、金币、设置、音量等存档数据保存在你的设备本地应用私有目录，<strong>不会上传到我们的服务器</strong>。本游戏没有自建服务器。</p>
@@ -94,7 +95,7 @@
         <tbody>
           <tr><td>TapTap 登录标识</td><td>openId、unionId、登录令牌</td><td>登录游戏，建立游戏内账号标识，用于防沉迷</td></tr>
           <tr><td>实名认证与防沉迷</td><td>姓名、身份证件号码、出生日期/年龄段、认证结果、可玩时长</td><td>实名核验、年龄判断、限制未成年人游戏时段和时长</td></tr>
-          <tr><td>设备与网络</td><td>设备型号、系统版本、CPU/内存信息、Android ID、网络类型、IP 地址、日志</td><td>网络连接、兼容性、安全与故障排查</td></tr>
+          <tr><td>设备与网络</td><td>设备型号、系统版本、CPU/内存信息、Android ID、OAID（匿名设备标识符）、网络类型与状态、IP 地址、日志</td><td>设备识别、网络连接、兼容性、登录/防沉迷安全风控与故障排查（不用于广告）</td></tr>
           <tr><td>本地存档</td><td>游戏进度、角色与设置</td><td>保存在本机，供你继续游玩</td></tr>
         </tbody>
       </table>
@@ -116,7 +117,7 @@
       <table>
         <thead><tr><th>SDK 名称</th><th>提供方</th><th>使用目的</th><th>主要处理的个人信息</th></tr></thead>
         <tbody>
-          <tr><td>TapSDK（含 TapTap 登录、合规认证）</td><td>易玩（上海）网络科技有限公司</td><td>TapTap 登录、实名认证、未成年人防沉迷</td><td>TapTap 账号标识、姓名、身份证件号码、出生日期/年龄段、认证结果、设备与网络信息、IP、日志</td></tr>
+          <tr><td>TapSDK（含 TapTap 登录、合规认证）</td><td>易玩（上海）网络科技有限公司</td><td>TapTap 登录、实名认证、未成年人防沉迷与安全风控</td><td>TapTap 账号标识、姓名、身份证件号码、出生日期/年龄段、认证结果、设备型号、系统版本、Android ID、OAID（匿名设备标识符）、网络类型、IP、日志</td></tr>
         </tbody>
       </table>
       <p>TapSDK 的隐私政策：<a href="https://developer.taptap.cn/docs/sdk/start/agreement/" rel="noopener">https://developer.taptap.cn/docs/sdk/start/agreement/</a></p>
@@ -134,7 +135,7 @@
     <section>
       <h2>六、我们如何共享、转让、公开披露信息</h2>
       <ul>
-        <li><strong>共享：</strong>为了完成 TapTap 登录、实名认证和防沉迷，必须把相关登录/实名/设备信息交给 TapSDK/TapTap 及其合规服务渠道处理；此外，我们不会主动向其他第三方共享你的个人信息。</li>
+        <li><strong>共享：</strong>为了完成 TapTap 登录、实名认证和防沉迷，必须把相关登录/实名/设备信息（含 Android ID、OAID 等设备标识）交给 TapSDK/TapTap 及其合规服务渠道处理；此外，我们不会主动向其他第三方共享你的个人信息。</li>
         <li><strong>转让：</strong>当前不存在将你的个人信息转让给第三方的业务；若未来发生合并、分立等情形，我们会依法告知。</li>
         <li><strong>公开披露：</strong>除法律要求或取得你的单独同意外，我们不会公开披露你的个人信息。</li>
       </ul>
